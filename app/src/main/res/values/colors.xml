@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kk_blue">#FF1565C0</color>
+    <color name="kk_white">#FFFFFFFF</color>
+    <color name="kk_background">#FFF5F9FF</color>
+    <color name="ic_launcher_background">#FFFFFFFF</color>
+</resources>

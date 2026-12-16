@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KelasKita" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/kk_background</item>
+        <item name="android:colorPrimary">@color/kk_blue</item>
+        <item name="android:colorAccent">@color/kk_blue</item>
+        <item name="android:statusBarColor">@color/kk_blue</item>
+    </style>
+</resources>

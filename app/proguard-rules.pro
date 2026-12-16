@@ -1,0 +1,11 @@
+# Retrofit + Gson: pertahankan model data dan anotasi
+-keepattributes Signature, InnerClasses, EnclosingMethod, *Annotation*
+-keep class com.kelaskita.app.data.model.** { *; }
+-keep,allowobfuscation,allowshrinking interface retrofit2.Call
+-keep,allowobfuscation,allowshrinking class retrofit2.Response
+-keep,allowobfuscation,allowshrinking class kotlin.coroutines.Continuation
+-keep,allowobfuscation,allowshrinking class com.google.gson.reflect.TypeToken
+-keep,allowobfuscation,allowshrinking class * extends com.google.gson.reflect.TypeToken
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn retrofit2.**
